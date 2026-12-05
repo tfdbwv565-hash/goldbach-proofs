@@ -41,7 +41,7 @@ hE(κ) for every κ > 0  ⟹  hOff  ⟹  task(X³, ∀ x3 > 0)           (R20)
 
 ## 3. Reusable, task-agnostic results (the importable archive)
 
-44 archived result slots in `verified-0bcdba874/` (62 files: modules, checkpoints and the verification logs of each round; every module compiles standalone under the pinned toolchain with clean axioms). That directory is held **locally** in this research workspace (it is not part of this repository and is not pushed here, for the pre-acceptance confidentiality split described in §1/§2); the two `Conjectures.Goldbach.*` modules listed below are the parts already submitted as PRs. Highlights outside the gap application:
+44 archived result slots in `verified-0bcdba874/` (63 files: modules, checkpoints and the verification logs of each round; every module compiles standalone under the pinned toolchain with clean axioms). That directory is held **locally** in this research workspace (it is not part of this repository and is not pushed here, for the pre-acceptance confidentiality split described in §1/§2); the two `Conjectures.Goldbach.*` modules listed below are the parts already submitted as PRs. Highlights outside the gap application:
 
 - `Conjectures.Goldbach.DivisorsSubpoly` (PR **#8109**): Wigert–Ramanujan `∀ε>0 ∃C ∀n: τ(n) ≤ C·n^ε` — first Lean formalization.
 - `Conjectures.Goldbach.CubicEnergyNegatives` (PR **#8113**): `¬hEnergy` for **every** integer cubic, via a parametric four-form constant identity and odd-symmetry families; also refutes `hR3Subpoly` for `X³` (taxicab multiplicity).
